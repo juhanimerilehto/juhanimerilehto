@@ -12,7 +12,7 @@ Doctoral Researcher, University of Vaasa · MTech studies, University of Turku �
 
 ### Security tooling (authorized testing only)
 
-- **[artex-lite](https://github.com/juhanimerilehto/artex-lite)** – single-binary agentic security-testing tool rebuilt from ARTEX: planner, gated worker, scope gate; a finding is kept only when recorded traffic proves it
+- **[artex-lite](https://github.com/juhanimerilehto/artex-lite)** – single-binary agentic security-testing tool rebuilt from ARTEX: planner, gated worker, scope gate; a finding is kept only when recorded traffic proves it ([evaluation data](https://doi.org/10.5281/zenodo.25205332))
 - **[artex-lite-hornet](https://github.com/juhanimerilehto/artex-lite-hornet)** – ARTEX Lite with a frozen scope: targets are declared and resolved once, then locked
 - **[scadawatch](https://github.com/juhanimerilehto/scadawatch)** – passive finder of internet-exposed ICS/SCADA hosts that builds a per-host map of exposed services, CVEs, public exploits and the attack techniques each exposure enables
 - **[scadawatch-artex](https://github.com/juhanimerilehto/scadawatch-artex)** – bridge that turns scadawatch priority hosts into a scoped, frozen-target artex engagement
